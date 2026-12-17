@@ -18,7 +18,7 @@ type Props = {
 
 function Control({ label, selected, danger, children, onClick }: { label: string; selected?: boolean; danger?: boolean; children: ReactNode; onClick: () => void }) {
   return (
-    <button onClick={onClick} aria-label={label} aria-pressed={selected} title={label} className={`flex h-[50px] min-w-[38px] flex-col items-center justify-center gap-1 px-1 transition sm:h-[54px] sm:min-w-[54px] sm:px-2.5 ${danger ? 'bg-[#ca5137] text-[#fffaf3] hover:bg-[#a8412d]' : selected ? 'bg-[#d8c49a] text-[#1c2b33]' : 'text-[#d1d6d3] hover:bg-white/[.08] hover:text-white'}`}>
+    <button onClick={onClick} aria-label={label} aria-pressed={selected} title={label} className={`flex h-[50px] min-w-[38px] flex-col items-center justify-center gap-1 px-1 transition sm:h-[54px] sm:min-w-[54px] sm:px-2.5 ${danger ? 'bg-[#5b67d6] text-white hover:bg-[#484fae]' : selected ? 'bg-[#9ba4ea] text-[#18202f]' : 'text-[#d1d6d3] hover:bg-white/[.08] hover:text-white'}`}>
       {children}<span className="hidden text-[9px] sm:block">{label}</span>
     </button>
   )
@@ -32,8 +32,8 @@ export function MeetingControls({ mic, camera, sharing, panel, onMic, onCamera, 
   return (
     <footer className="flex h-[82px] shrink-0 items-center justify-center border-t border-white/[.08] bg-[#142630] px-3">
       <div className="flex items-center border border-white/[.08] bg-[#1a303b] shadow-[0_12px_42px_rgba(0,0,0,.24)]">
-        <Control label={mic ? t('mute') : t('turnOnMic')} selected={mic} onClick={onMic}>{mic ? <Mic size={18} /> : <MicOff size={18} className="text-[#ee9b87]" />}</Control>
-        <Control label={camera ? t('turnOffCamera') : t('turnOnCamera')} selected={camera} onClick={onCamera}>{camera ? <Video size={18} /> : <VideoOff size={18} className="text-[#ee9b87]" />}</Control>
+        <Control label={mic ? t('mute') : t('turnOnMic')} selected={mic} onClick={onMic}>{mic ? <Mic size={18} /> : <MicOff size={18} className="text-[#aeb5ef]" />}</Control>
+        <Control label={camera ? t('turnOffCamera') : t('turnOnCamera')} selected={camera} onClick={onCamera}>{camera ? <Video size={18} /> : <VideoOff size={18} className="text-[#aeb5ef]" />}</Control>
         <Control label={sharing ? t('stopShare') : t('shareScreen')} selected={sharing} onClick={onShare}><MonitorUp size={18} /></Control>
         <Control label={t('chat')} selected={panel === 'chat'} onClick={() => onPanel('chat')}><MessageSquareText size={18} /></Control>
         <Control label={t('participants')} selected={panel === 'participants'} onClick={() => onPanel('participants')}><UsersRound size={18} /></Control>

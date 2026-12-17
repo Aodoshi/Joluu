@@ -68,13 +68,13 @@ export function SchedulePage() {
             <p className="mt-1 text-xs text-[#85857d]">{t('scheduleCopy')}</p>
           </div>
           <div className="space-y-5">
-            <label className="block"><span className="mb-2 block text-xs font-medium">{t('title')}</span><Input value={title} onChange={(e) => { setTitle(e.target.value); setError('') }} placeholder="Например, Планёрка команды" className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#ca5137] focus-visible:ring-[#ca5137]/20" /></label>
-            {error && <p className="-mt-3 text-xs text-[#bb3d40]">{error}</p>}
-            <label className="block"><span className="mb-2 block text-xs font-medium">{t('description')}</span><Textarea value={description} onChange={(e) => setDescription(e.target.value)} rows={3} className="resize-y rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#ca5137] focus-visible:ring-[#ca5137]/20" /></label>
+            <label className="block"><span className="mb-2 block text-xs font-medium">{t('title')}</span><Input value={title} onChange={(e) => { setTitle(e.target.value); setError('') }} placeholder="Например, Планёрка команды" className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#5b67d6] focus-visible:ring-[#5b67d6]/20" /></label>
+            {error && <p className="-mt-3 text-xs text-[#b83c50]">{error}</p>}
+            <label className="block"><span className="mb-2 block text-xs font-medium">{t('description')}</span><Textarea value={description} onChange={(e) => setDescription(e.target.value)} rows={3} className="resize-y rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#5b67d6] focus-visible:ring-[#5b67d6]/20" /></label>
             <div className="grid gap-4 sm:grid-cols-3">
-              <label><span className="mb-2 block text-xs font-medium">{t('date')}</span><Input type="date" value={date} onChange={(e) => { setDate(e.target.value); setError('') }} className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#ca5137] focus-visible:ring-[#ca5137]/20" /></label>
-              <label><span className="mb-2 block text-xs font-medium">{t('time')}</span><Input type="time" value={time} onChange={(e) => { setTime(e.target.value); setError('') }} className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#ca5137] focus-visible:ring-[#ca5137]/20" /></label>
-              <label><span className="mb-2 block text-xs font-medium">{t('duration')}</span><select value={duration} onChange={(e) => setDuration(e.target.value)} className="h-10 w-full rounded-md border border-[#d1cec4] bg-white px-3 text-sm outline-none focus:border-[#ca5137]"><option value="30">30 {t('min')}</option><option value="45">45 {t('min')}</option><option value="60">60 {t('min')}</option><option value="90">90 {t('min')}</option></select></label>
+              <label><span className="mb-2 block text-xs font-medium">{t('date')}</span><Input type="date" value={date} onChange={(e) => { setDate(e.target.value); setError('') }} className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#5b67d6] focus-visible:ring-[#5b67d6]/20" /></label>
+              <label><span className="mb-2 block text-xs font-medium">{t('time')}</span><Input type="time" value={time} onChange={(e) => { setTime(e.target.value); setError('') }} className="h-10 rounded-md border-[#d1cec4] bg-white shadow-none focus-visible:border-[#5b67d6] focus-visible:ring-[#5b67d6]/20" /></label>
+              <label><span className="mb-2 block text-xs font-medium">{t('duration')}</span><select value={duration} onChange={(e) => setDuration(e.target.value)} className="h-10 w-full rounded-md border border-[#d1cec4] bg-white px-3 text-sm outline-none focus:border-[#5b67d6]"><option value="30">30 {t('min')}</option><option value="45">45 {t('min')}</option><option value="60">60 {t('min')}</option><option value="90">90 {t('min')}</option></select></label>
             </div>
           </div>
         </section>
@@ -82,16 +82,16 @@ export function SchedulePage() {
           <section className="border border-[#d9d5ca] bg-[#fbfaf6] p-5">
             <h2 className="text-sm font-semibold">{t('meetingOptions')}</h2>
             <div className="mt-4 space-y-3 border-t border-[#e4e0d6] pt-4">
-              <label className="flex items-center justify-between gap-3 text-xs"><span className="flex items-center gap-2"><LockKeyhole size={14} className="text-[#85857d]" /> {t('waitingRoom')}</span><input type="checkbox" checked={waitingRoom} onChange={(e) => setWaitingRoom(e.target.checked)} className="accent-[#ca5137]" /></label>
-              <label className="flex items-center justify-between gap-3 text-xs"><span className="flex items-center gap-2"><Video size={14} className="text-[#85857d]" /> {t('recordMeeting')}</span><input type="checkbox" checked={recording} onChange={(e) => setRecording(e.target.checked)} className="accent-[#ca5137]" /></label>
+              <label className="flex items-center justify-between gap-3 text-xs"><span className="flex items-center gap-2"><LockKeyhole size={14} className="text-[#85857d]" /> {t('waitingRoom')}</span><input type="checkbox" checked={waitingRoom} onChange={(e) => setWaitingRoom(e.target.checked)} className="accent-[#5b67d6]" /></label>
+              <label className="flex items-center justify-between gap-3 text-xs"><span className="flex items-center gap-2"><Video size={14} className="text-[#85857d]" /> {t('recordMeeting')}</span><input type="checkbox" checked={recording} onChange={(e) => setRecording(e.target.checked)} className="accent-[#5b67d6]" /></label>
             </div>
           </section>
           <section className="border border-[#d9d5ca] bg-[#fbfaf6] p-5">
-            <div className="flex items-center gap-2 text-sm font-semibold"><CalendarDays size={16} className="text-[#ca5137]" /> {title.trim() || t('instant')}</div>
+            <div className="flex items-center gap-2 text-sm font-semibold"><CalendarDays size={16} className="text-[#5b67d6]" />             {title.trim() || t('instant')}</div>
             <p className="mt-2 text-xs text-[#777a74]">{previewDate ? new Intl.DateTimeFormat(language === 'ru' ? 'ru-RU' : 'ky-KG', { weekday: 'long', day: 'numeric', month: 'long' }).format(previewDate) : t('date')}</p>
             <p className="mt-1 text-xs text-[#777a74]">{time} · {duration} {t('min')}</p>
           </section>
-          <Button onClick={create} className="h-10 w-full gap-2 rounded-md bg-[#ca5137] text-sm text-white hover:bg-[#a8412d]">
+          <Button onClick={create} className="h-10 w-full gap-2 rounded-md bg-[#5b67d6] text-sm text-white hover:bg-[#484fae]">
             {t('createAndJoin')} <ArrowUpRight size={15} />
           </Button>
         </aside>
@@ -100,13 +100,13 @@ export function SchedulePage() {
       <Dialog open={created !== null} onOpenChange={(open) => { if (!open) setCreated(null) }}>
       {created && <DialogContent showCloseButton={false} className="max-w-[460px] rounded-none border-[#d9d5ca] bg-[#f3f1e9] p-7 shadow-2xl md:p-9">
           <span className="grid h-11 w-11 place-items-center rounded-full bg-[#dce7d7] text-[#516a48]"><Check size={20} /></span>
-          <p className="mt-6 text-[10px] font-semibold uppercase tracking-[.18em] text-[#ca5137]">{t('ready')}</p>
+          <p className="mt-6 text-[10px] font-semibold uppercase tracking-[.18em] text-[#5b67d6]">{t('ready')}</p>
           <DialogHeader className="gap-1">
             <DialogTitle className="text-xl font-semibold">{t('success')}</DialogTitle>
             <DialogDescription className="text-xs text-[#85857d]">{created.id}</DialogDescription>
           </DialogHeader>
-          <label className="mt-6 block"><span className="mb-2 block text-[10px] font-semibold uppercase tracking-[.12em] text-[#85857d]">{t('invitation')}</span><div className="flex items-center border-b border-[#c8c4b8] py-2"><Link2 size={14} className="shrink-0 text-[#85857d]" /><input readOnly value={created.url} className="min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" /><button onClick={copy} className="inline-flex items-center gap-1 text-xs font-semibold text-[#ca5137]">{copied ? t('copied') : t('copy')} <Copy size={12} /></button></div></label>
-          <div className="mt-7 flex items-center justify-between gap-3"><button onClick={() => setCreated(null)} className="text-xs text-[#777a74] hover:text-[#192a37]">{t('cancel')}</button><Button onClick={() => navigate(`/meeting/${created.id}`)} className="h-10 gap-2 rounded-full bg-[#ca5137] px-5 text-xs text-white hover:bg-[#a8412d]">{t('joinMeeting')} <ArrowUpRight size={14} /></Button></div>
+          <label className="mt-6 block"><span className="mb-2 block text-[10px] font-semibold uppercase tracking-[.12em] text-[#85857d]">{t('invitation')}</span><div className="flex items-center border-b border-[#c8c4b8] py-2"><Link2 size={14} className="shrink-0 text-[#85857d]" /><input readOnly value={created.url} className="min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" /><button onClick={copy} className="inline-flex items-center gap-1 text-xs font-semibold text-[#5b67d6]">{copied ? t('copied') : t('copy')} <Copy size={12} /></button></div></label>
+          <div className="mt-7 flex items-center justify-between gap-3"><button onClick={() => setCreated(null)} className="text-xs text-[#777a74] hover:text-[#18202f]">{t('cancel')}</button><Button onClick={() => navigate(`/meeting/${created.id}`)} className="h-10 gap-2 rounded-full bg-[#5b67d6] px-5 text-xs text-white hover:bg-[#484fae]">{t('joinMeeting')} <ArrowUpRight size={14} /></Button></div>
       </DialogContent>}
       </Dialog>
     </div>

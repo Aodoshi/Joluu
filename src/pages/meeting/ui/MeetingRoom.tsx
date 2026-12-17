@@ -64,8 +64,8 @@ export function MeetingRoom() {
     <div className="flex h-[100dvh] flex-col overflow-hidden bg-[#10232c] text-[#edf0e9]">
       <header className="flex h-[70px] shrink-0 items-center gap-4 border-b border-white/[.08] bg-[#142630] px-4 md:px-6">
         <button onClick={() => navigate('/')} className="flex shrink-0 items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center bg-[#ca5137]"><span className="h-3 w-3 rotate-45 border-2 border-[#fffaf3]" /></span>
-          <span className="hidden text-sm font-semibold tracking-[-.05em] text-white sm:inline">joluu<span className="text-[#e7b784]">.</span></span>
+          <span className="grid h-8 w-8 place-items-center bg-[#5b67d6]"><span className="h-3 w-3 rotate-45 border-2 border-white" /></span>
+          <span className="hidden text-sm font-semibold tracking-[-.05em] text-white sm:inline">joluu<span className="text-[#9ba4ea]">.</span></span>
         </button>
         <span className="h-7 w-px bg-white/10" />
         <div className="min-w-0 flex-1">
@@ -73,7 +73,7 @@ export function MeetingRoom() {
           <div className="mt-1 flex items-center gap-2 text-[9px] text-[#91a1a1]"><span className="font-mono tracking-wider">{t('meetingId')} {id}</span><span className="text-[#4c666e]">/</span><span className="tabular-nums">{duration}</span></div>
         </div>
         <div className="hidden items-center gap-1.5 border-r border-white/10 pr-4 text-[10px] text-[#9bbca7] sm:flex"><Signal size={13} /> {t('connected')}</div>
-        <button onClick={copyLink} className="flex h-9 items-center gap-2 border border-white/10 px-3 text-[10px] text-[#d3d9d4] transition hover:border-[#d7bd8e]/60 hover:text-white">
+        <button onClick={copyLink} className="flex h-9 items-center gap-2 border border-white/10 px-3 text-[10px] text-[#d3d9d4] transition hover:border-[#9ba4ea]/60 hover:text-white">
           {copied ? <Check size={13} className="text-[#9bbca7]" /> : <Link2 size={13} />}
           <span className="hidden sm:inline">{copied ? t('copied') : t('invite')}</span>
         </button>
@@ -103,19 +103,19 @@ export function MeetingRoom() {
 
       <Dialog open={leaveOpen} onOpenChange={setLeaveOpen}>
       {leaveOpen && <DialogContent showCloseButton={false} className="max-w-[410px] rounded-none border-white/10 bg-[#1a303a] p-7 text-[#edf0e9] shadow-2xl md:p-9">
-          <span className="grid h-11 w-11 place-items-center border border-[#df8b70]/30 bg-[#ca5137]/15 text-[#e99278]"><LogOut size={18} /></span>
-          <p className="mt-6 text-[9px] font-semibold uppercase tracking-[.17em] text-[#d7bd8e]">{t('roomFooter')}</p>
+          <span className="grid h-11 w-11 place-items-center border border-[#9ba4ea]/30 bg-[#5b67d6]/15 text-[#aeb5ef]"><LogOut size={18} /></span>
+          <p className="mt-6 text-[9px] font-semibold uppercase tracking-[.17em] text-[#9ba4ea]">{t('roomFooter')}</p>
           <DialogHeader className="gap-2">
             <DialogTitle className="text-lg font-semibold text-[#f0eee7]">{t('leaveConfirm')}</DialogTitle>
             <DialogDescription className="text-xs leading-5 text-[#a2b0ad]">{t('leaveConfirmText')}</DialogDescription>
           </DialogHeader>
           <div className="mt-7 flex items-center justify-between gap-4">
             <button onClick={() => setLeaveOpen(false)} className="text-xs text-[#b3bfbb] hover:text-white">{t('cancel')}</button>
-            <button onClick={() => navigate('/')} className="flex h-10 items-center gap-2 bg-[#ca5137] px-4 text-xs font-medium text-white hover:bg-[#a8412d]">{t('leaveMeeting')} <ArrowUpRight size={14} /></button>
+            <button onClick={() => navigate('/')} className="flex h-10 items-center gap-2 bg-[#5b67d6] px-4 text-xs font-medium text-white hover:bg-[#484fae]">{t('leaveMeeting')} <ArrowUpRight size={14} /></button>
           </div>
       </DialogContent>}
       </Dialog>
-      {toast && <div className="toast-in fixed bottom-24 left-1/2 z-50 border border-[#d7bd8e]/25 bg-[#d7bd8e] px-4 py-2.5 text-xs font-medium text-[#192a37]">{toast}</div>}
+      {toast && <div className="toast-in fixed bottom-24 left-1/2 z-50 border border-[#9ba4ea]/25 bg-[#9ba4ea] px-4 py-2.5 text-xs font-medium text-[#18202f]">{toast}</div>}
     </div>
   )
 }

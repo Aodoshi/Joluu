@@ -47,38 +47,38 @@
 }
 
 :root {
-  --background: #f3f1e9;
-  --foreground: #192a37;
-  --card: #fbfaf6;
-  --card-foreground: #192a37;
-  --popover: #fbfaf6;
-  --popover-foreground: #192a37;
-  --primary: #ca5137;
-  --primary-foreground: #fffaf3;
-  --secondary: #e9e6dc;
-  --secondary-foreground: #192a37;
-  --muted: #e9e6dc;
-  --muted-foreground: #777a74;
-  --accent: #e9e6dc;
-  --accent-foreground: #192a37;
-  --destructive: #bb3d40;
-  --border: #dcd9cf;
-  --input: #dcd9cf;
-  --ring: #ca5137;
+  --background: #f4f5f7;
+  --foreground: #18202f;
+  --card: #fbfbfc;
+  --card-foreground: #18202f;
+  --popover: #fbfbfc;
+  --popover-foreground: #18202f;
+  --primary: #5b67d6;
+  --primary-foreground: #ffffff;
+  --secondary: #e7e9ef;
+  --secondary-foreground: #18202f;
+  --muted: #e7e9ef;
+  --muted-foreground: #747b8c;
+  --accent: #e7e9ef;
+  --accent-foreground: #18202f;
+  --destructive: #b83c50;
+  --border: #dfe2e8;
+  --input: #dfe2e8;
+  --ring: #5b67d6;
   --radius: 0.5rem;
-  --sidebar: #192a37;
-  --sidebar-foreground: #f3f1e9;
-  --sidebar-primary: #ca5137;
-  --sidebar-primary-foreground: #fffaf3;
-  --sidebar-accent: #273b49;
-  --sidebar-accent-foreground: #f3f1e9;
-  --sidebar-border: #344755;
-  --sidebar-ring: #ca5137;
-  --chart-1: #ca5137;
-  --chart-2: #3a6182;
-  --chart-3: #7d8c62;
-  --chart-4: #d1a96c;
-  --chart-5: #8d727e;
+  --sidebar: #18202f;
+  --sidebar-foreground: #f4f5f7;
+  --sidebar-primary: #5b67d6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #293447;
+  --sidebar-accent-foreground: #f4f5f7;
+  --sidebar-border: #354158;
+  --sidebar-ring: #5b67d6;
+  --chart-1: #5b67d6;
+  --chart-2: #3f86c6;
+  --chart-3: #6a9b78;
+  --chart-4: #9a86d1;
+  --chart-5: #d47b9a;
 }
 
 * { box-sizing: border-box; }
@@ -86,7 +86,7 @@ html { min-width: 320px; background: var(--background); }
 body { @apply m-0 bg-background text-foreground antialiased; }
 button, input, textarea, select { font: inherit; }
 button, a { cursor: pointer; }
-::selection { background: #d8755f4d; }
+::selection { background: #5b67d64d; }
 
 .app-canvas {
   background-color: var(--background);

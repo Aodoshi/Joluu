@@ -64,7 +64,7 @@ export function DashboardPage() {
         <div className="flex flex-wrap gap-2">
           <Button
             onClick={createMeeting}
-            className="h-10 gap-2 rounded-lg bg-[#ca5137] px-4 text-sm text-white hover:bg-[#a8412d]"
+            className="h-10 gap-2 rounded-lg bg-[#5b67d6] px-4 text-sm text-white hover:bg-[#484fae]"
           >
             <Video size={16} /> {t("instant")}
           </Button>
@@ -90,7 +90,7 @@ export function DashboardPage() {
             </div>
             <Link
               to="/schedule"
-              className="inline-flex items-center gap-1 text-xs font-medium text-[#a8432d] hover:underline"
+              className="inline-flex items-center gap-1 text-xs font-medium text-[#484fae] hover:underline"
             >
               {t("schedule")} <ArrowUpRight size={13} />
             </Link>
@@ -103,7 +103,7 @@ export function DashboardPage() {
               </p>
               <Link
                 to="/schedule"
-                className="mt-3 text-xs font-medium text-[#a8432d] hover:underline"
+                className="mt-3 text-xs font-medium text-[#484fae] hover:underline"
               >
                 {t("create")}
               </Link>
@@ -127,7 +127,7 @@ export function DashboardPage() {
                       </p>
                     </div>
                     <div className="min-w-0">
-                      <p className="truncate text-sm font-medium text-[#192a37] group-hover:text-[#a8432d]">
+                      <p className="truncate text-sm font-medium text-[#18202f] group-hover:text-[#484fae]">
                         {meeting.title}
                       </p>
                       <p className="mt-1 flex items-center gap-1.5 text-xs text-[#85857d]">
@@ -144,7 +144,7 @@ export function DashboardPage() {
                     </span>
                     <ArrowUpRight
                       size={15}
-                      className="text-[#99958b] group-hover:text-[#ca5137]"
+                      className="text-[#99958b] group-hover:text-[#5b67d6]"
                     />
                   </Link>
                 );
@@ -226,13 +226,13 @@ export function DashboardPage() {
               </Button>
             </div>
             {quickJoinError && (
-              <p className="mt-2 text-[11px] text-[#bb3d40]">
+              <p className="mt-2 text-[11px] text-[#b83c50]">
                 {quickJoinError}
               </p>
             )}
           </section>
           <div className="flex items-start gap-3 border-t border-[#d9d5ca] pt-4 text-xs leading-5 text-[#777a74]">
-            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#dcc7a5] text-[10px] font-semibold text-[#573b2c]">
+            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#dde0f7] text-[10px] font-semibold text-[#484fae]">
               {displayName
                 .split(" ")
                 .map((part) => part[0])

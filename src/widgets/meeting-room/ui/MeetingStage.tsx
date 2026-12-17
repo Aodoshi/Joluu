@@ -20,7 +20,7 @@ function ParticipantTile({ person }: { person: RoomParticipant }) {
       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-[#0e1f28]/75 px-3 py-2.5 text-white sm:px-4">
         <span className="truncate pr-2 text-xs font-medium">{person.name}</span>
         <span className="grid h-7 w-7 shrink-0 place-items-center rounded bg-white/10" aria-label={person.mic ? t('microphone') : t('mute')}>
-          {person.mic ? <Mic size={13} /> : <MicOff size={13} className="text-[#ee9b87]" />}
+          {person.mic ? <Mic size={13} /> : <MicOff size={13} className="text-[#aeb5ef]" />}
         </span>
       </div>
     </article>

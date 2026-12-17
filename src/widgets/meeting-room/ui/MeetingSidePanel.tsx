@@ -32,13 +32,13 @@ export function MeetingSidePanel({ panel, participants, messages, displayName, o
           <p className="text-center text-[9px] uppercase tracking-[.16em] text-[#71858a]">{t('today')} · {t('roomConversation')}</p>
           {messages.map((message) => <div key={message.id} className={`flex flex-col ${message.own ? 'items-end' : 'items-start'}`}>
             <div className="mb-1.5 flex items-center gap-2 text-[10px] text-[#91a0a1]"><span>{message.author}</span><span className="text-[#61777d]">{message.time}</span></div>
-            <p className={`max-w-[92%] px-3.5 py-3 text-xs leading-5 ${message.own ? 'bg-[#d7bd8e] text-[#1d3038]' : 'bg-white/[.07] text-[#e0e5e0]'}`}>{message.text}</p>
+            <p className={`max-w-[92%] px-3.5 py-3 text-xs leading-5 ${message.own ? 'bg-[#9ba4ea] text-[#18202f]' : 'bg-white/[.07] text-[#e0e5e0]'}`}>{message.text}</p>
           </div>)}
         </div>
         <div className="border-t border-white/[.08] p-4">
           <div className="flex items-center border border-white/[.1] bg-[#10232c] p-1.5">
             <input value={draft} onChange={(e) => setDraft(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && send()} placeholder={t('messagePlaceholder')} className="min-w-0 flex-1 bg-transparent px-2 text-xs text-white outline-none placeholder:text-[#71858a]" />
-            <button onClick={send} aria-label={t('send')} className="grid h-9 w-9 place-items-center bg-[#ca5137] text-white hover:bg-[#a8412d]"><Send size={14} /></button>
+            <button onClick={send} aria-label={t('send')} className="grid h-9 w-9 place-items-center bg-[#5b67d6] text-white hover:bg-[#484fae]"><Send size={14} /></button>
           </div>
         </div>
       </> : <div className="flex-1 overflow-y-auto p-3">
@@ -46,7 +46,7 @@ export function MeetingSidePanel({ panel, participants, messages, displayName, o
         {participants.map((person) => <div key={person.name} className="flex items-center gap-3 border-b border-white/[.055] px-2 py-3.5">
           <span className="display-type grid h-10 w-10 place-items-center border border-white/10 text-xs text-[#f1e7d2]" style={{ background: `${person.color}70` }}>{person.initials}</span>
           <div className="min-w-0 flex-1"><p className="truncate text-xs font-medium text-[#e4e8e4]">{person.name}</p><p className="mt-1 text-[10px] text-[#7f9193]">{person.name === displayName ? t('you') : t('inRoom')}</p></div>
-          <div className="flex items-center gap-2 text-[#91a3a3]">{person.mic ? <Mic size={13} /> : <MicOff size={13} className="text-[#e99881]" />}{person.camera ? <Camera size={13} /> : <CameraOff size={13} />}</div>
+          <div className="flex items-center gap-2 text-[#91a3a3]">{person.mic ? <Mic size={13} /> : <MicOff size={13} className="text-[#aeb5ef]" />}{person.camera ? <Camera size={13} /> : <CameraOff size={13} />}</div>
         </div>)}
       </div>}
     </aside>

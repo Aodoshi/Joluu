@@ -21,11 +21,11 @@ export function AppHeader() {
     <header className="relative z-20 border-b border-[#d9d5ca] bg-[#f3f1e9]/95">
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center justify-between gap-5 px-5 md:px-8">
         <NavLink to="/" className="flex shrink-0 items-center gap-2.5">
-          <span className="relative grid h-8 w-8 place-items-center rounded-[10px] bg-[#ca5137]">
+          <span className="relative grid h-8 w-8 place-items-center rounded-[10px] bg-[#5b67d6]">
             <span className="h-3 w-3 rotate-45 border-[2px] border-[#fffaf3]" />
             <span className="absolute bottom-[5px] right-[5px] h-1.5 w-1.5 rounded-full bg-[#f2c56b]" />
           </span>
-          <span className="text-[17px] font-semibold tracking-[-0.06em]">joluu<span className="text-[#ca5137]">.</span></span>
+          <span className="text-[17px] font-semibold tracking-[-0.06em]">joluu<span className="text-[#5b67d6]">.</span></span>
         </NavLink>
 
         <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 md:flex">
@@ -41,12 +41,12 @@ export function AppHeader() {
           <LanguageSwitch />
           <span className="hidden h-6 w-px bg-[#d9d5ca] sm:block" />
           <div className="flex items-center gap-2 rounded-full text-left">
-            <span className="grid h-8 w-8 place-items-center rounded-full bg-[#dcc7a5] text-[10px] font-semibold text-[#573b2c]">{initials}</span>
+            <span className="grid h-8 w-8 place-items-center rounded-full bg-[#dde0f7] text-[10px] font-semibold text-[#484fae]">{initials}</span>
             <span className="hidden text-xs font-medium sm:block">{displayName.split(' ')[0]}</span>
           </div>
           <Button
             render={<NavLink to="/schedule" className="hidden sm:inline-flex" />}
-            className="h-9 gap-1.5 rounded-full bg-[#ca5137] px-4 text-xs text-[#fffaf3] hover:bg-[#a8412d]"
+            className="h-9 gap-1.5 rounded-full bg-[#5b67d6] px-4 text-xs text-white hover:bg-[#484fae]"
           >
             <CirclePlus size={14} /> {t('create')}
           </Button>
